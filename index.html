@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BakeBound: How to Play</title>
+<style>
+body{font-family:Arial;background:#f5e1c8;margin:0;padding:0}
+.container{max-width:800px;margin:auto;padding:20px}
+h1,h2{color:#3b2f2f}
+.box{background:#fff;padding:15px;margin:10px 0;border-radius:8px}
+code{background:#eee;padding:2px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>🍰 BakeBound: Infinite Oven</h1>
+<div class="box">
+<p>A roguelike baking game you can play in your browser console or Node.js terminal.</p>
+</div>
+
+<h2>🎮 How to Play (Browser Console)</h2>
+<div class="box">
+<p>1. Open the game file in your browser.</p>
+<p>2. Open DevTools:</p>
+<ul>
+<li>Windows: <code>F12</code> or <code>Ctrl + Shift + I</code></li>
+<li>Mac: <code>Cmd + Option + I</code></li>
+</ul>
+
+<p>3. Go to the <b>Console tab</b></p>
+<p>4. Paste the game code</p>
+<p>5. The game starts automatically</p>
+
+<p><b>Controls:</b></p>
+<ul>
+<li><code>click ingredients</code> → add to dish</li>
+<li><code>Cook button</code> → submit dish for judging</li>
+<li><code>Risk Bake</code> → gamble for bonus points</li>
+<li><code>Skip</code> → move to next round (but lose momentum)</li>
+</ul>
+</div>
+
+<h2>🖥️ How to Play (Node.js)</h2>
+<div class="box">
+<p>1. Install Node.js: <a href="https://nodejs.org" target="_blank">https://nodejs.org</a></p>
+<p>2. Create a file called:</p>
+<code>game.js</code>
+
+<p>3. Paste the game code inside</p>
+
+<p>4. Run it in terminal:</p>
+<code>node game.js</code>
+
+<p><b>Controls:</b></p>
+<ul>
+<li><code>bake add flour</code> → add ingredient</li>
+<li><code>bake cook</code> → submit dish</li>
+<li><code>bake risk</code> → gamble for bonus score</li>
+<li><code>bake skip</code> → skip round (punishment possible)</li>
+</ul>
+</div>
+
+<h2>🔥 Game Loop Explained</h2>
+<div class="box">
+<ul>
+<li>Each round gives you a recipe challenge</li>
+<li>You build a dish using ingredients</li>
+<li>Cook to get judged</li>
+<li>Win → gain score + coins + streak</li>
+<li>Lose → lose streak and momentum</li>
+<li>Every 5 rounds → boss judge appears</li>
+<li>Game is infinite and gets harder forever</li>
+</ul>
+</div>
+
+<h2>🏆 Winning Strategy Tips</h2>
+<div class="box">
+<ul>
+<li>Build streaks early — they scale your score</li>
+<li>Don’t overfill dishes (precision matters)</li>
+<li>Use Risk Bake only when ahead</li>
+<li>Save momentum for boss rounds</li>
+</ul>
+</div>
+
+<h2>🍰 About</h2>
+<div class="box">
+<p>BakeBound is an experimental roguelike baking simulator built for fun, chaos, and infinite runs.</p>
+<p>No graphics needed. Just strategy, pressure, and ovens that never stop heating up.</p>
+</div>
+
+</div>
+</body>
+</html>
